@@ -1,0 +1,857 @@
+/* Start Media Screen navbar */
+
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .brand
+    {
+        width: 25%;
+        letter-spacing: 1px;
+        font-weight: 300;
+        padding: 10px 10px;
+        float: none;
+        border-bottom: 1px solid #666666;
+    }
+
+    .brand a
+    {
+        font-size: 20px;
+    }
+
+    .links
+    {
+        width: 100%;
+        padding: 10px 15px;
+    }
+
+    .links ul li a 
+    {
+        font-size: 12px;
+        font-weight: 500;
+        padding: 15px 10px;
+        margin: 10px auto;
+    }
+}
+
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .brand
+    {
+        width: 10%;
+        font-weight: 300;
+        padding: 15px 15px;
+    }
+
+    .brand a
+    {
+        font-size: 20px;
+    }
+
+    .links
+    {
+        width: 90%;
+        padding: 15x 10px;
+    }
+
+    .links ul li a 
+    {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 15px 7px;
+        margin: 1px;
+    }
+}
+@media screen and (min-width:769px) and (max-width:992px)
+{
+    .brand
+    {
+        width: 15%;
+        font-weight: 300;
+        padding: 15px 15px;
+    }
+
+    .brand a
+    {
+        font-size: 20px;
+    }
+
+    .links
+    {
+        width: 80%;
+        padding: 15x 10px;
+    }
+
+    .links ul li a 
+    {
+        font-size: 17px;
+        font-weight: 500;
+        padding: 10px 10px;
+        margin: 1px;
+    }
+}
+/* End Media Screen navbar */
+
+/* Start Media Screen OF Slider Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .slider  h3
+        {
+            font-size:18px;
+        }
+    .slider  h1
+        {
+            font-size:40px;
+        }
+    .slider  h4
+        {
+            font-size:20px;
+        }
+
+        .slider-items
+        {
+            position: relative;
+            top: 45%;
+        }
+
+}
+
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .slider  h3
+        {
+            font-size:20px;
+        }
+    .slider  h1
+        {
+            font-size:50px;
+        }
+    .slider  h4
+        {
+            font-size:22px;
+        }
+
+        .slider-items
+        {
+            position: relative;
+            top: 46%;
+        }
+
+}
+@media screen and (min-width:769px) and (max-width:992px)
+{
+    .slider  h3
+        {
+            font-size:25px;
+        }
+    .slider  h1
+        {
+            font-size:60px;
+        }
+    .slider  h4
+        {
+            font-size:23px;
+        }
+
+        .slider-items
+        {
+            position: relative;
+            top: 50%;
+        }
+
+}
+
+/* End Media Screen OF Slider Section */
+
+/* start Media screen of About section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .about-section
+    {
+        width: 100%;
+    }
+
+    .about-items
+    {
+        width: 100%;
+        position: relative;
+        left: 0px;
+        padding: 20px;
+    }
+
+    .content-about
+    {
+        width: 100%;
+    }
+
+    .content-about h2
+    {
+        font-size: 29px;
+    }
+
+    .content-about p
+    {
+        font-size: 17px;
+    }
+
+    .about-cv
+    {
+        width: 100%;
+    }
+
+    .about-cv ul
+    {
+        text-align: left;
+        width: 100%;
+    }
+
+    .about-cv ul li
+    {
+        float: none;
+    }
+    .move
+    {
+        position: relative;
+        left: 0;
+    }
+    .btn-link
+    {
+        padding: 10px 10px;
+        width: 50px;
+    }
+    /* -------------------- */
+    .profile
+    {
+        width: 100%;
+        float: none;
+    }
+
+    .profile-img
+    {
+        width: 90%;
+        position: relative;
+        left: 0px;
+        top: 0px;
+        margin: auto;
+        overflow: hidden;
+    }
+    .pro-img
+    {
+        width: 100%;
+        padding: 5px;
+    }
+
+    .layer
+    {
+        width: 100%;
+        /* padding: 20px; */
+    }
+
+    .frame-photo
+    {
+        width: 100%;
+        position: relative;
+        left: 0px;
+        border: none;
+
+    }
+}
+
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .about-section
+    {
+        width: 100%;
+    }
+
+    .about-items
+    {
+        width: 100%;
+        position: relative;
+        left: 0px;
+        padding: 20px;
+    }
+
+    .content-about
+    {
+        width: 100%;
+    }
+
+    .content-about h2
+    {
+        font-size: 29px;
+    }
+
+    .content-about p
+    {
+        font-size: 17px;
+    }
+
+    .about-cv
+    {
+        width: 100%;
+    }
+
+    .about-cv ul
+    {
+        text-align: left;
+        width: 100%;
+    }
+
+    .about-cv ul li
+    {
+        float: none;
+    }
+    .move
+    {
+        position: relative;
+        left: 0;
+    }
+    .btn-link
+    {
+        padding: 10px 10px;
+        width: 50px;
+    }
+    /* -------------------- */
+    .profile
+    {
+        width: 100%;
+        float: none;
+    }
+
+    .profile-img
+    {
+        width: 90%;
+        position: relative;
+        left: 0px;
+        top: 0px;
+        margin: auto;
+        overflow: hidden;
+    }
+    .pro-img
+    {
+        width: 100%;
+        padding: 5px;
+    }
+
+    .layer
+    {
+        width: 100%;
+        /* padding: 20px; */
+    }
+
+    .frame-photo
+    {
+        width: 100%;
+        position: relative;
+        left: 0px;
+        border: none;
+
+    }
+}
+
+@media screen and (min-width:769px) and (max-width:992px)
+{
+    .about-section
+    {
+        width: 100%;
+    }
+
+    .about-items
+    {
+        width: 40%;
+    }
+
+    .content-about
+    {
+        width: 100%;
+    }
+
+    .content-about h2
+    {
+        font-size: 29px;
+    }
+
+    .content-about p
+    {
+        font-size: 16px;
+    }
+
+    .about-cv
+    {
+        width: 100%;
+    }
+
+    .about-cv ul
+    {
+        width: 100%;
+        border-left: 2px solid #666666 ;
+    }
+
+    .about-cv ul li
+    {
+        text-align: left;
+        float: none;
+        padding: 10px 0;
+    }
+    .move
+    {
+        left: 0;
+    }
+    .btn-link
+    {
+        position: relative;
+        left: 0;
+        padding: 5px 10px;
+        margin: 1px;
+    }
+    /* -------------------- */
+    .profile
+    {
+        width: 40%;
+    }
+
+    .profile-img
+    {
+        
+        position: relative;
+        top: 10px;
+        left: 10px;
+        overflow: hidden;
+    }
+    .pro-img
+    {
+        width: 100%;
+    }
+
+    .layer
+    {
+        width: 100%;
+    }
+
+    .frame-photo
+    {
+        width: 100%;
+        position: relative;
+        left: 20px;
+        top: 1px;
+    }
+}
+
+/* End Media screen of About section */
+
+/* Start Servecis Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .services-section
+    {
+        width: 100%;
+        /* background-color: aqua; */
+        text-align: center;
+    }
+
+    .services-section h2
+    {
+        width: 100%;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    .services-section h2::after
+    {
+        width: 110px;
+        height: 10px;
+        position: absolute;
+        right: 36%;
+    }
+    .services-section h2::before
+    {
+        width: 170px;
+        position: absolute;
+        left: 30%;
+        top: 94.5%;
+    }
+    
+    .service-list
+    {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .services-section
+    {
+        width: 100%;
+        /* background-color: aqua; */
+        text-align: center;
+    }
+
+    .services-section h2
+    {
+        width: 100%;
+        font-size: 35px;
+        font-weight: 600;
+    }
+
+    .services-section h2::after
+    {
+        width: 110px;
+        height: 10px;
+        position: absolute;
+        right: 40%;
+    }
+    .services-section h2::before
+    {
+        width: 170px;
+        position: absolute;
+        left: 33%;
+        top: 94%;
+    }
+    
+    .service-list
+    {
+        width: 50%;
+    }
+}
+
+@media screen and (min-width:769px) and (max-width:992px)
+{
+    .services-section
+    {
+        width: 100%;
+        /* background-color: aqua; */
+        text-align: center;
+    }
+
+    .services-section h2
+    {
+        width: 100%;
+        font-size: 35px;
+        font-weight: 600;
+    }
+
+    .services-section h2::after
+    {
+        width: 110px;
+        height: 10px;
+        position: absolute;
+        right: 42%;
+    }
+    .services-section h2::before
+    {
+        width: 170px;
+        position: absolute;
+        left: 37%;
+        top: 94%;
+    }
+    
+    .service-list
+    {
+        width: 50%;
+    }
+}
+
+/* End Servecis Section */
+/* Start Media of Portfolio Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .portfolio-section
+    {
+        width: 100%;
+        padding-top: 1px;
+        text-align: center;
+    }
+    .port-head h2
+    {
+        font-size: 30px;
+        font-weight: 600;
+    }
+    .port-head h2::after
+    {
+        height: 10px;
+        position: absolute;
+        top: 85%;
+        right: 39%;
+    }
+    .port-head h2::before
+    {
+        width: 170px;
+        position: absolute;
+        top: 92.5%;
+        left: 32%;
+    }
+    .port-head button
+    {
+        font-size: 17;
+    }
+    .port-items
+    {
+        width: 100%;
+    }
+
+}
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .port-head h2
+    {
+        font-size: 35px;
+        font-weight: 600;
+    }
+    .port-head h2::after
+    {
+        height: 10px;
+        position: absolute;
+        top: 85%;
+        right: 40%;
+    }
+    .port-head h2::before
+    {
+        width: 170px;
+        position: absolute;
+        top: 92.5%;
+        left: 36%;
+    }
+    .port-head button
+    {
+        font-size: 18;
+    }
+    .port-items
+    {
+        width: 100%;
+    }
+
+}
+/* End Media of Portfolio Section */
+/* Start Media Of caption Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .cap-icon
+    {
+        width: 100%;
+    }
+}
+
+/* End Media Of caption Section */
+/* start Media Of Testimonial Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .testimonial-section
+    {
+        width: 100%;
+    }
+
+
+
+    .test-item
+    {
+        width: 100%;
+    }
+
+    .t-img
+    {
+        width: 30%;
+    }
+
+    .test-head h2::after
+    {
+        position: absolute;
+        top: 90%;
+        right: 40%;
+    }
+    .test-head h2::before
+    {
+        z-index: 2;
+        width: 250px;
+        position: absolute;
+        top: 96%;
+        left: 26%;
+    }
+}
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .testimonial-section
+    {
+        width: 100%;
+    }
+
+
+
+    .test-item
+    {
+        width: 100%;
+    }
+
+    .t-img
+    {
+        width: 30%;
+    }
+
+}
+/* End Media Of Testimonial Section */
+/* Start Media Of Blog Section */
+@media screen and (min-width:0px) and (max-width:600px)
+{
+    .blog-item1
+    {
+        margin: 0;
+        width: 100%;
+        float: none;
+        position: relative;
+        left: 0%;
+    }
+    .blog-item2
+    {
+        margin: 0;
+        width: 100%;
+        float: none;
+        position: relative;
+        right: 0%;
+    }
+}
+@media screen and (min-width:601px) and (max-width:768px)
+{
+    .blog-item1
+    {
+        margin: 0;
+        width: 100%;
+        float: none;
+        position: relative;
+        left: 0%;
+    }
+    .blog-item2
+    {
+        margin: 0;
+        width: 100%;
+        float: none;
+        position: relative;
+        right: 0%;
+    }
+}
+/* End Media Of Blog Section */
+/* Start Media Of Contact Section */
+@media screen and (max-width:600px) 
+{
+    .contact-section
+    {
+        text-align: center;
+        width: 100%;
+        padding-top: 1px;
+        margin-top: 150px;
+    }
+
+    .contact-head h2
+    {
+        color: #333 ;
+        font-size: 35px;
+        font-weight: 700;
+    }
+    .contact-head  h2::after
+    {
+        height: 10px;
+        position: absolute;
+        top: 85%;
+        right: 40%;
+    }
+    .contact-head h2::before
+    {
+        position: absolute;
+        top: 93.5%;
+        left: 30%;
+    }
+
+    .contact-item
+    {
+        width: 100%;
+    }
+    .contact-item form button
+    {
+        width: 30%;
+        position: relative;
+        left: -30%;
+    }
+
+}
+@media screen and (max-width:768px) 
+{
+    .contact-section
+    {
+        text-align: center;
+        width: 100%;
+        padding-top: 1px;
+        margin-top: 150px;
+    }
+
+    .contact-head h2
+    {
+        color: #333 ;
+        font-size: 35px;
+        font-weight: 700;
+    }
+    .contact-head  h2::after
+    {
+        height: 10px;
+        position: absolute;
+        top: 85%;
+        right: 40%;
+    }
+    .contact-head h2::before
+    {
+        position: absolute;
+        top: 93.5%;
+        left: 30%;
+    }
+
+    .contact-item
+    {
+        width: 100%;
+    }
+    .contact-item form button
+    {
+        width: 20%;
+        position: relative;
+        left: -35%;
+    }
+
+}
+@media screen and (max-width:992px) 
+{
+    .contact-section
+    {
+        text-align: center;
+        width: 100%;
+        padding-top: 1px;
+        margin-top: 150px;
+    }
+
+    .contact-head h2
+    {
+        color: #333 ;
+        font-size: 35px;
+        font-weight: 700;
+    }
+    .contact-head  h2::after
+    {
+        height: 10px;
+        position: absolute;
+        top: 85%;
+        right: 40%;
+    }
+    .contact-head h2::before
+    {
+        position: absolute;
+        top: 93.5%;
+        left: 30%;
+    }
+
+    .contact-item
+    {
+        width: 100%;
+    }
+    .contact-item form button
+    {
+        width: 20%;
+        position: relative;
+        left: -35%;
+    }
+
+}
+/* End Media Of Contact Section */
